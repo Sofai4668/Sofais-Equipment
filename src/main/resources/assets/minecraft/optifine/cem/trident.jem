@@ -1,0 +1,376 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [32, 32],
+	"texture": "textures/entity/trident/trident.png",
+	"models": [
+		{
+			"part": "body",
+			"id": "body",
+			"invertAxis": "xy",
+			"translate": [0, -27, 0],
+			"submodels": [
+				{
+					"id": "bone",
+					"invertAxis": "xy",
+					"translate": [0, 27, 0]
+				},
+				{
+					"id": "trident",
+					"invertAxis": "xy",
+					"translate": [0, 0, 0],
+					"submodels": [
+						{
+							"id": "trident2",
+							"invertAxis": "xy",
+							"translate": [-11.35, 6, 0],
+							"rotate": [0, 0, 45],
+							"boxes": [
+								{
+									"coordinates": [21, 9, 0, 2, 2, 1],
+									"uvNorth": [23, 5, 21, 7],
+									"uvEast": [22, 5, 23, 7],
+									"uvSouth": [21, 5, 23, 7],
+									"uvWest": [21, 5, 22, 7],
+									"uvUp": [21, 5, 23, 6],
+									"uvDown": [21, 6, 23, 7]
+								},
+								{
+									"coordinates": [20, 3, 0, 1, 7, 1],
+									"uvNorth": [21, 6, 20, 13],
+									"uvEast": [20, 6, 21, 13],
+									"uvSouth": [20, 6, 21, 13],
+									"uvWest": [20, 6, 21, 13],
+									"uvUp": [20, 6, 21, 7],
+									"uvDown": [20, 12, 21, 13]
+								},
+								{
+									"coordinates": [24, 8, 0, 2, 2, 1],
+									"uvNorth": [26, 6, 24, 8],
+									"uvEast": [25, 6, 26, 8],
+									"uvSouth": [24, 6, 26, 8],
+									"uvWest": [24, 6, 25, 8],
+									"uvUp": [24, 6, 26, 7],
+									"uvDown": [24, 7, 26, 8]
+								},
+								{
+									"coordinates": [19, 2, 0, 1, 7, 1],
+									"uvNorth": [20, 7, 19, 14],
+									"uvEast": [19, 7, 20, 14],
+									"uvSouth": [19, 7, 20, 14],
+									"uvWest": [19, 7, 20, 14],
+									"uvUp": [19, 7, 20, 8],
+									"uvDown": [19, 13, 20, 14]
+								},
+								{
+									"coordinates": [21, 8, 0, 1, 1, 1],
+									"uvNorth": [22, 7, 21, 8],
+									"uvEast": [21, 7, 22, 8],
+									"uvSouth": [21, 7, 22, 8],
+									"uvWest": [21, 7, 22, 8],
+									"uvUp": [21, 7, 22, 8],
+									"uvDown": [21, 7, 22, 8]
+								},
+								{
+									"coordinates": [23, 6, 0, 1, 3, 1],
+									"uvNorth": [24, 7, 23, 10],
+									"uvEast": [23, 7, 24, 10],
+									"uvSouth": [23, 7, 24, 10],
+									"uvWest": [23, 7, 24, 10],
+									"uvUp": [23, 7, 24, 8],
+									"uvDown": [23, 9, 24, 10]
+								},
+								{
+									"coordinates": [22, 3, 0, 1, 5, 1],
+									"uvNorth": [23, 8, 22, 13],
+									"uvEast": [22, 8, 23, 13],
+									"uvSouth": [22, 8, 23, 13],
+									"uvWest": [22, 8, 23, 13],
+									"uvUp": [22, 8, 23, 9],
+									"uvDown": [22, 12, 23, 13]
+								},
+								{
+									"coordinates": [24, 7, 0, 1, 1, 1],
+									"uvNorth": [25, 8, 24, 9],
+									"uvEast": [24, 8, 25, 9],
+									"uvSouth": [24, 8, 25, 9],
+									"uvWest": [24, 8, 25, 9],
+									"uvUp": [24, 8, 25, 9],
+									"uvDown": [24, 8, 25, 9]
+								},
+								{
+									"coordinates": [21, 3, 0, 1, 4, 1],
+									"uvNorth": [22, 9, 21, 13],
+									"uvEast": [21, 9, 22, 13],
+									"uvSouth": [21, 9, 22, 13],
+									"uvWest": [21, 9, 22, 13],
+									"uvUp": [21, 9, 22, 10],
+									"uvDown": [21, 12, 22, 13]
+								},
+								{
+									"coordinates": [25, 5, 0, 2, 2, 1],
+									"uvNorth": [27, 9, 25, 11],
+									"uvEast": [26, 9, 27, 11],
+									"uvSouth": [25, 9, 27, 11],
+									"uvWest": [25, 9, 26, 11],
+									"uvUp": [25, 9, 27, 10],
+									"uvDown": [25, 10, 27, 11]
+								},
+								{
+									"coordinates": [24, 3, 0, 1, 3, 1],
+									"uvNorth": [25, 10, 24, 13],
+									"uvEast": [24, 10, 25, 13],
+									"uvSouth": [24, 10, 25, 13],
+									"uvWest": [24, 10, 25, 13],
+									"uvUp": [24, 10, 25, 11],
+									"uvDown": [24, 12, 25, 13]
+								},
+								{
+									"coordinates": [23, 3, 0, 1, 2, 1],
+									"uvNorth": [24, 11, 23, 13],
+									"uvEast": [23, 11, 24, 13],
+									"uvSouth": [23, 11, 24, 13],
+									"uvWest": [23, 11, 24, 13],
+									"uvUp": [23, 11, 24, 12],
+									"uvDown": [23, 12, 24, 13]
+								},
+								{
+									"coordinates": [25, 4, 0, 1, 1, 1],
+									"uvNorth": [26, 11, 25, 12],
+									"uvEast": [25, 11, 26, 12],
+									"uvSouth": [25, 11, 26, 12],
+									"uvWest": [25, 11, 26, 12],
+									"uvUp": [25, 11, 26, 12],
+									"uvDown": [25, 11, 26, 12]
+								},
+								{
+									"coordinates": [18, 1, 0, 1, 3, 1],
+									"uvNorth": [19, 12, 18, 15],
+									"uvEast": [18, 12, 19, 15],
+									"uvSouth": [18, 12, 19, 15],
+									"uvWest": [18, 12, 19, 15],
+									"uvUp": [18, 12, 19, 13],
+									"uvDown": [18, 14, 19, 15]
+								},
+								{
+									"coordinates": [17, 0, 0, 1, 3, 1],
+									"uvNorth": [18, 13, 17, 16],
+									"uvEast": [17, 13, 18, 16],
+									"uvSouth": [17, 13, 18, 16],
+									"uvWest": [17, 13, 18, 16],
+									"uvUp": [17, 13, 18, 14],
+									"uvDown": [17, 15, 18, 16]
+								},
+								{
+									"coordinates": [16, -1, 0, 1, 3, 1],
+									"uvNorth": [17, 14, 16, 17],
+									"uvEast": [16, 14, 17, 17],
+									"uvSouth": [16, 14, 17, 17],
+									"uvWest": [16, 14, 17, 17],
+									"uvUp": [16, 14, 17, 15],
+									"uvDown": [16, 16, 17, 17]
+								},
+								{
+									"coordinates": [15, -2, 0, 1, 3, 1],
+									"uvNorth": [16, 15, 15, 18],
+									"uvEast": [15, 15, 16, 18],
+									"uvSouth": [15, 15, 16, 18],
+									"uvWest": [15, 15, 16, 18],
+									"uvUp": [15, 15, 16, 16],
+									"uvDown": [15, 17, 16, 18]
+								},
+								{
+									"coordinates": [14, -3, 0, 1, 3, 1],
+									"uvNorth": [15, 16, 14, 19],
+									"uvEast": [14, 16, 15, 19],
+									"uvSouth": [14, 16, 15, 19],
+									"uvWest": [14, 16, 15, 19],
+									"uvUp": [14, 16, 15, 17],
+									"uvDown": [14, 18, 15, 19]
+								},
+								{
+									"coordinates": [13, -4, 0, 1, 3, 1],
+									"uvNorth": [14, 17, 13, 20],
+									"uvEast": [13, 17, 14, 20],
+									"uvSouth": [13, 17, 14, 20],
+									"uvWest": [13, 17, 14, 20],
+									"uvUp": [13, 17, 14, 18],
+									"uvDown": [13, 19, 14, 20]
+								},
+								{
+									"coordinates": [12, -5, 0, 1, 3, 1],
+									"uvNorth": [13, 18, 12, 21],
+									"uvEast": [12, 18, 13, 21],
+									"uvSouth": [12, 18, 13, 21],
+									"uvWest": [12, 18, 13, 21],
+									"uvUp": [12, 18, 13, 19],
+									"uvDown": [12, 20, 13, 21]
+								},
+								{
+									"coordinates": [11, -6, 0, 1, 3, 1],
+									"uvNorth": [12, 19, 11, 22],
+									"uvEast": [11, 19, 12, 22],
+									"uvSouth": [11, 19, 12, 22],
+									"uvWest": [11, 19, 12, 22],
+									"uvUp": [11, 19, 12, 20],
+									"uvDown": [11, 21, 12, 22]
+								},
+								{
+									"coordinates": [10, -7, 0, 1, 3, 1],
+									"uvNorth": [11, 20, 10, 23],
+									"uvEast": [10, 20, 11, 23],
+									"uvSouth": [10, 20, 11, 23],
+									"uvWest": [10, 20, 11, 23],
+									"uvUp": [10, 20, 11, 21],
+									"uvDown": [10, 22, 11, 23]
+								},
+								{
+									"coordinates": [9, -8, 0, 1, 3, 1],
+									"uvNorth": [10, 21, 9, 24],
+									"uvEast": [9, 21, 10, 24],
+									"uvSouth": [9, 21, 10, 24],
+									"uvWest": [9, 21, 10, 24],
+									"uvUp": [9, 21, 10, 22],
+									"uvDown": [9, 23, 10, 24]
+								},
+								{
+									"coordinates": [8, -9, 0, 1, 3, 1],
+									"uvNorth": [9, 22, 8, 25],
+									"uvEast": [8, 22, 9, 25],
+									"uvSouth": [8, 22, 9, 25],
+									"uvWest": [8, 22, 9, 25],
+									"uvUp": [8, 22, 9, 23],
+									"uvDown": [8, 24, 9, 25]
+								},
+								{
+									"coordinates": [7, -10, 0, 1, 3, 1],
+									"uvNorth": [8, 23, 7, 26],
+									"uvEast": [7, 23, 8, 26],
+									"uvSouth": [7, 23, 8, 26],
+									"uvWest": [7, 23, 8, 26],
+									"uvUp": [7, 23, 8, 24],
+									"uvDown": [7, 25, 8, 26]
+								},
+								{
+									"coordinates": [6, -11, 0, 1, 3, 1],
+									"uvNorth": [7, 24, 6, 27],
+									"uvEast": [6, 24, 7, 27],
+									"uvSouth": [6, 24, 7, 27],
+									"uvWest": [6, 24, 7, 27],
+									"uvUp": [6, 24, 7, 25],
+									"uvDown": [6, 26, 7, 27]
+								},
+								{
+									"coordinates": [5, -12, 0, 1, 3, 1],
+									"uvNorth": [6, 25, 5, 28],
+									"uvEast": [5, 25, 6, 28],
+									"uvSouth": [5, 25, 6, 28],
+									"uvWest": [5, 25, 6, 28],
+									"uvUp": [5, 25, 6, 26],
+									"uvDown": [5, 27, 6, 28]
+								},
+								{
+									"coordinates": [4, -13, 0, 1, 3, 1],
+									"uvNorth": [5, 26, 4, 29],
+									"uvEast": [4, 26, 5, 29],
+									"uvSouth": [4, 26, 5, 29],
+									"uvWest": [4, 26, 5, 29],
+									"uvUp": [4, 26, 5, 27],
+									"uvDown": [4, 28, 5, 29]
+								},
+								{
+									"coordinates": [3, -14, 0, 1, 3, 1],
+									"uvNorth": [4, 27, 3, 30],
+									"uvEast": [3, 27, 4, 30],
+									"uvSouth": [3, 27, 4, 30],
+									"uvWest": [3, 27, 4, 30],
+									"uvUp": [3, 27, 4, 28],
+									"uvDown": [3, 29, 4, 30]
+								},
+								{
+									"coordinates": [2, -15, 0, 1, 3, 1],
+									"uvNorth": [3, 28, 2, 31],
+									"uvEast": [2, 28, 3, 31],
+									"uvSouth": [2, 28, 3, 31],
+									"uvWest": [2, 28, 3, 31],
+									"uvUp": [2, 28, 3, 29],
+									"uvDown": [2, 30, 3, 31]
+								},
+								{
+									"coordinates": [1, -16, 0, 1, 3, 1],
+									"uvNorth": [2, 29, 1, 32],
+									"uvEast": [1, 29, 2, 32],
+									"uvSouth": [1, 29, 2, 32],
+									"uvWest": [1, 29, 2, 32],
+									"uvUp": [1, 29, 2, 30],
+									"uvDown": [1, 31, 2, 32]
+								},
+								{
+									"coordinates": [0, -16, 0, 1, 2, 1],
+									"uvNorth": [1, 30, 0, 32],
+									"uvEast": [0, 30, 1, 32],
+									"uvSouth": [0, 30, 1, 32],
+									"uvWest": [0, 30, 1, 32],
+									"uvUp": [0, 30, 1, 31],
+									"uvDown": [0, 31, 1, 32]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"part": "base",
+			"id": "base",
+			"invertAxis": "xy",
+			"translate": [0, -27, 0],
+			"submodels": [
+				{
+					"id": "bone2",
+					"invertAxis": "xy",
+					"translate": [0, 27, 0]
+				}
+			]
+		},
+		{
+			"part": "left_spike",
+			"id": "left_spike",
+			"invertAxis": "xy",
+			"translate": [0, -27, 0],
+			"submodels": [
+				{
+					"id": "bone3",
+					"invertAxis": "xy",
+					"translate": [0, 27, 0]
+				}
+			]
+		},
+		{
+			"part": "middle_spike",
+			"id": "middle_spike",
+			"invertAxis": "xy",
+			"translate": [0, -27, 0],
+			"submodels": [
+				{
+					"id": "bone4",
+					"invertAxis": "xy",
+					"translate": [0, 27, 0]
+				}
+			]
+		},
+		{
+			"part": "right_spike",
+			"id": "right_spike",
+			"invertAxis": "xy",
+			"mirrorTexture": "u",
+			"translate": [0, -27, 0],
+			"submodels": [
+				{
+					"id": "bone5",
+					"invertAxis": "xy",
+					"translate": [0, 27, 0]
+				}
+			]
+		}
+	]
+}

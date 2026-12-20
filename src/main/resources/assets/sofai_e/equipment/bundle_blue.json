@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid_leggings": [
+      {
+        "texture": "sofai_e:blue_belt"
+      }
+    ],
+    "humanoid": [
+      {
+        "texture": "sofai_e:blue_backpack"
+      }
+    ]
+  }
+}

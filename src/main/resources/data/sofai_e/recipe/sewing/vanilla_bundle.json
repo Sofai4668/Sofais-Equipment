@@ -1,0 +1,12 @@
+{
+  "type": "sofai_e:sewing",
+  "ingredient": "minecraft:bundle",
+  "components": {
+    "minecraft:item_model": "minecraft:bundle",
+    "!minecraft:equippable": {},
+    "minecraft:item_name": {
+      "translate": "item.minecraft.bundle"
+    },
+    "!minecraft:lore": {}
+  }
+}
